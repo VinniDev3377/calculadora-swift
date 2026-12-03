@@ -102,7 +102,7 @@ struct ContentView: View {
         }
         .buttonStyle(.plain)
         .frame(maxWidth: .infinity)
-        .layoutPriority(widthRatio)
+        .layoutPriority(Double(widthRatio))
     }
 
     // Converte o texto exibido em número, aceitando vírgula ou ponto.
